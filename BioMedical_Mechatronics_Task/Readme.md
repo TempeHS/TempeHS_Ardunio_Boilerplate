@@ -18,7 +18,7 @@ Students will design, document, and prototype a Biomedical device specific to a 
 
 ## Task 3 Support
 - [Patient Profiles](#Patient-profiles)
-- Folder structure for [Code Samples](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/Ardunio_Bootcamp)
+- Folder structure for [Code Samples](https://github.com/TempeHS/TempeHS_Ardunio_Bootcamp)
 - Example of a [high-level concept pictorial](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/BioMedical_Mechatronics_Task/Task_Support/ConceptPictorialExample.jpg)
 - Download the [UAT Template](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/BioMedical_Mechatronics_Task/Task_Support/UAT_TestPlan%20Templatev2.docx)
 - What is [Empathy Mapping](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/BioMedical_Mechatronics_Task/Task_Support/EmpathyMap.md)?

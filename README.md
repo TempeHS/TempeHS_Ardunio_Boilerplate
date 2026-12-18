@@ -6,7 +6,7 @@
     1. [Bootcamp PipeLine](#bootcamp-pipeline)
     2. [BoilerPlate PipeLine](#boilerplate-pipeline)
 3. [TempeHS Actuators](#tempehs-actuators)
-4. [TempeHS Display Modules](tempehs-display-modules)
+4. [TempeHS Display Modules](#tempehs-display-modules)
 5. [TempeHS Sensors](#tempehs-sensors)
 6. [TempeHS Shields & Modules](#tempehs-shields--modules)
 7. [Planning & Modelling Mechatronic Tools](#planning--modelling-mechatronic-tools)
@@ -85,7 +85,7 @@
 2. [Ardunio Motor Shield V3](https://store.arduino.cc/products/arduino-motor-shield-rev3)
 3. [New HC-06 Bluetooth Module](https://www.aranacorp.com/en/arduino-and-bluetooth-module-hc-06/)
 4. [Adafruit Music Maker MP3 Shield](https://learn.adafruit.com/adafruit-music-maker-shield-vs1053-mp3-wav-wave-ogg-vorbis-player)
-5. [Sunfounder 4 Motor Drive Shield](http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield) 
+5. [Sunfounder 4 Motor Drive Shield](https://web.archive.org/web/20260423053729/http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield)
 6. [Sparkfun Step Motor Driver](https://github.com/sparkfun/Easy_Driver)
 7. Generic W5500 Ethernet & SD Card Shield - `#include <SPI.h>` & `#include <Ethernet.h>`
 8. [Digital Line Sensor]()
