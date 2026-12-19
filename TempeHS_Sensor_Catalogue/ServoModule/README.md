@@ -6,8 +6,8 @@ Download the GERBER file [here](https://github.com/TempeHS/TempeHS_Ardunio_Boile
 
 Download the Fritzing file to edit the circuit  [here](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/ServoModule/ServoModule.fzz).
 
-![Front of Module](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/ServoModule/front.svg)
-![Back of Module](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/ServoModule/back.svg)
+![Front of Module](front.svg)
+![Back of Module](back.svg)
 
 ## Powering different microcontrollers:
 1. **Arduino Uno** jump VREG and power to 5.1 jack or to VIN & GND pin

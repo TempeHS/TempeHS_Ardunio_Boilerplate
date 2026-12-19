@@ -44,15 +44,15 @@
 ## TempeHS Actuators
 - 180Deg Micro Servos Max load: plastic geared is 9g & metal geared is 13.4g
 - Continuous Servos
-  - Parralax 900-00008 v1.0
-  - Emoro DM0100
+  - [Parallax 900-00008 v1.0](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/DataSheets/Parallax-900-00008.pdf)
+  - [Emoro DM0100](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/DataSheets/Emoro_DM-0100.pdf)
 - 180 Degree Servos
- - RDS3115
- - DS3115
- - HiTec HS-625
+  - [RDS3115](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/DataSheets/RDS3115.pdf)
+  - DS3115
+  - [HiTec HS-625MG](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/DataSheets/HiTech_HS-625MG.pdf)
 - 270 Degree Servos
- - RDS3115
- - DS3115
+  - [RDS3115](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/DataSheets/RDS3115.pdf)
+  - DS3115
 - Bi-axial right angle 1:48 DC geared hobby motor (plastic & metal geared)
 - 3.7V 716RPM Micro Coreless DC Motors
 - 3.7V 8520RMP Micro Coreless DC Motors
@@ -81,18 +81,18 @@
 *Read the documentation in the [TempeHS Sensor Catalogue](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_Sensor_Catalogue) folder*
 
 ## TempeHS Shields & Modules
-1. [DFRobot LCD/Button Shield](https://wiki.dfrobot.com/LCD_KeyPad_Shield_For_Arduino_SKU__DFR0009)
+1. [DFRobot LCD/Button Shield](https://wiki.dfrobot.com/dfr0009)
 2. [Ardunio Motor Shield V3](https://store.arduino.cc/products/arduino-motor-shield-rev3)
 3. [New HC-06 Bluetooth Module](https://www.aranacorp.com/en/arduino-and-bluetooth-module-hc-06/)
 4. [Adafruit Music Maker MP3 Shield](https://learn.adafruit.com/adafruit-music-maker-shield-vs1053-mp3-wav-wave-ogg-vorbis-player)
-5. [Sunfounder 4 Motor Drive Shield](https://web.archive.org/web/20260423053729/http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield)
+5. [Sunfounder 4 Motor Drive Shield](https://www.sunfounder.com/products/motor-driver-shield)
 6. [Sparkfun Step Motor Driver](https://github.com/sparkfun/Easy_Driver)
-7. Generic W5500 Ethernet & SD Card Shield - `#include <SPI.h>` & `#include <Ethernet.h>`
-8. [Digital Line Sensor]()
-9. [5x Analogue Line Sensor]()
+7. Generic W5500 Ethernet & SD Card Shield - `#include <SPI.h>` & `#include <Ethernet.h>` ([Arduino Ethernet library](https://docs.arduino.cc/libraries/ethernet/))
+8. [Digital Line Sensor](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_Sensor_Catalogue/Sensor_Kit/Line_Finder_v1.1)
+9. 5x Channel TCRT5000 Digital Line Sensor
 10. [TZT TCS34725 Color Sensor Recognition Module](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_Sensor_Catalogue/Examples/IIC_TCS34725_RGB_Color_Sensor)
 11. [DHT22 Temp & Humidity Sensor](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_Sensor_Catalogue/Examples/DHT22_Temp_and_Humid_Sensor)
-12. [HC-SR04 Ultrasonic Sensor]()
+12. [HC-SR04 Ultrasonic Sensor](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_INCLUDE_Libraries/GenericUltrasonicSensor)
 
 *Note we have micro & SD cards for the MP3 & W5500 shields which both can also be used for data logging*
 

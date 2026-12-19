@@ -42,7 +42,7 @@
 ## Biomedical
 1. [Ear-clip Heart Rate Sensor](https://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/) - **Digital Pulse** - The Heart Rate Ear clip kit contains a ear clip and a receiver module which returns a HR measured in BPM, measures >=30bpm.
 2. [Finger or Wrist Strap Hear Rate Sensor](https://wiki.seeedstudio.com/Grove-Finger-clip_Heart_Rate_Sensor/) - **IIC** - This module is based on optical technology which measures the variation human blood movement in the vessel and returns a HR measured in BPM.
-3. [GSR (Galvanic Skin Response) Sensor]() - **Analog** - GSR Sensor stands for galvanic skin response and it is a method of measuring the electrical conductance of the skin. It can be used to reflect human emotional activity.
+3. [GSR (Galvanic Skin Response) Sensor](https://wiki.seeedstudio.com/Grove-GSR_Sensor/) - **Analog** - GSR Sensor stands for galvanic skin response and it is a method of measuring the electrical conductance of the skin. It can be used to reflect human emotional activity.
 4. [Step Counter](https://wiki.seeedstudio.com/Grove-Step_Counter-BMA456/) - **IIC** - A small, triaxial, low-g high performance accelerations module that's works as a portable pedometer.
 5. [Alcohol Sensor](https://wiki.seeedstudio.com/Grove-Alcohol_Sensor/) - **Analog** - Alcohol Sensor which has good sensitivity and fast response to alcohol. It is suitable for making Breathalyzer. This sensor outputs a voltage inversely proportional to the alcohol concentration in air.
 
@@ -72,9 +72,9 @@
 
 ## Other sensors
 *Note these generic sensors they are common but require research and testing as they are not documented like the above sensors.*
-![Kit 1](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/generic_sensor_kit1.png)
-![Kit 2](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/TempeHS_Sensor_Catalogue/generic_sensor_kit2.png)
+![Kit 1](generic_sensor_kit1.png)
+![Kit 2](generic_sensor_kit2.png)
 
 Seead Grove Sensors to buy when back in stock:
-- https://www.seeedstudio.com/Grove-Collision-Sensor.html
-- https://www.seeedstudio.com/Grove-Chest-Strap-Heart-Rate-Sensor-p-1115.html
+- [Grove - Collision Sensor](https://www.seeedstudio.com/Grove-Collision-Sensor.html)
+- [Grove - Chest Strap Heart Rate Sensor](https://www.seeedstudio.com/Grove-Chest-Strap-Heart-Rate-Sensor-p-1115.html)

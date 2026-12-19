@@ -2,7 +2,7 @@
 
 A low code 2 wheel robot library designed and written by Ben Jones @ Tempe High School
 Licenses:
-Code is GNUGPL licensed: https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/Ardunio_2Wheel_Robot_Boilerplate/myAIDriver/LICENSE
+Code is GNUGPL licensed: https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/Ardunio_AIDriver_Boilerplate/myAIDriver/LICENSE
 Content is Creative Commons licensed: https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/LICENSE
 
 Source acknowledgements:

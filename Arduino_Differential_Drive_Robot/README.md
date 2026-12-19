@@ -17,6 +17,8 @@ Design and build an autonomous OOP-controlled differential drive mechatronic pro
 14. 5x20 fuse
 15. 2x 100µF 25v capacitors
 
+See also [Premium Components](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/blob/main/Arduino_Differential_Drive_Robot/Premium_Components.md) for higher-grade wheels and servos.
+
 ## Optional Components
 1. Micro Servo Motor - mount ultrasonic sensor
 2. Micro Switch - collision detection
